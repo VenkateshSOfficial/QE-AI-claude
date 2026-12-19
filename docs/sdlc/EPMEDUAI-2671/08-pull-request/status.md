@@ -2,10 +2,10 @@
 feature_id: "EPMEDUAI-2671"
 stage: 8
 stage_id: "pull-request"
-stage_status: "Not Started"
-artifact_status: null
+stage_status: "Approved"
+artifact_status: "Approved"
 iteration: 1
-updated_at: null
+updated_at: "2026-12-19T15:21:56Z"
 ---
 
 # Stage 8/8: Pull Request (status)
@@ -16,16 +16,19 @@ updated_at: null
 |---|---|
 | Feature | EPMEDUAI-2671: Basic E-Commerce Web Application |
 | Agent | `release-manager` |
-| Stage status | **Not Started** |
+| Stage status | **Approved** |
 | Artifact | [pr-description.md](./pr-description.md) |
-| Artifact status | — |
+| Artifact status | Approved |
 | Iteration | 1 |
-| Started | — |
-| Last updated | — |
-| Approved by | — |
-| Approved at | — |
+| Started | 2026-12-19T15:20:15Z |
+| Last updated | 2026-12-19T15:21:56Z |
+| Approved by | Venkatesh S |
+| Approved at | 2026-12-19T15:21:56Z |
 
 ## Timeline
 
 | Time (UTC) | Iteration | Event | Stage status | Artifact status | Actor | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-19T15:20:15Z | 1 | stage started (iteration 1 draft created) | In Progress | Draft | orchestrator | — |
+| 2026-12-19T15:21:20Z | 1 | submitted for human review (iteration 1) | Awaiting Approval | Draft | release-manager | PR description + CHANGELOG composed; draft PR recommended; known limitations VD-001..VD-007; blocked on no git remote and gh not installed |
+| 2026-12-19T15:21:56Z | 1 | approved (iteration 1) | Approved | Approved | Venkatesh S (human) | — |
