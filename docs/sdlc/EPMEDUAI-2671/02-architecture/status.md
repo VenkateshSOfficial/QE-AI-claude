@@ -2,10 +2,10 @@
 feature_id: "EPMEDUAI-2671"
 stage: 2
 stage_id: "architecture"
-stage_status: "Not Started"
-artifact_status: null
+stage_status: "Approved"
+artifact_status: "Approved"
 iteration: 1
-updated_at: null
+updated_at: "2026-12-19T14:03:58Z"
 ---
 
 # Stage 2/8: Architecture (status)
@@ -16,16 +16,19 @@ updated_at: null
 |---|---|
 | Feature | EPMEDUAI-2671: Basic E-Commerce Web Application |
 | Agent | `solution-architect` |
-| Stage status | **Not Started** |
+| Stage status | **Approved** |
 | Artifact | [architecture.md](./architecture.md) |
-| Artifact status | — |
+| Artifact status | Approved |
 | Iteration | 1 |
-| Started | — |
-| Last updated | — |
-| Approved by | — |
-| Approved at | — |
+| Started | 2026-12-19T13:57:54Z |
+| Last updated | 2026-12-19T14:03:58Z |
+| Approved by | Venkatesh S |
+| Approved at | 2026-12-19T14:03:58Z |
 
 ## Timeline
 
 | Time (UTC) | Iteration | Event | Stage status | Artifact status | Actor | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-19T13:57:54Z | 1 | stage started (iteration 1 draft created) | In Progress | Draft | orchestrator | — |
+| 2026-12-19T14:03:01Z | 1 | submitted for human review (iteration 1) | Awaiting Approval | Draft | solution-architect | npm-workspaces monorepo (shared/server/client), Express 5 + pg + Vite React; opaque-token httpOnly session in PG, fixed 1h; scrypt; 7 ADRs; full FR/NFR traceability |
+| 2026-12-19T14:03:58Z | 1 | approved (iteration 1) | Approved | Approved | Venkatesh S (human) | — |
