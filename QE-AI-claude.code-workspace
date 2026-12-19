@@ -1,0 +1,6 @@
+{
+  "folders": [
+    { "name": "AI framework (QE-AI-claude)", "path": "." },
+    { "name": "application", "path": "../application" }
+  ]
+}

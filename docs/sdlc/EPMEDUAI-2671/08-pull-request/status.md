@@ -5,7 +5,7 @@ stage_id: "pull-request"
 stage_status: "Approved"
 artifact_status: "Approved"
 iteration: 1
-updated_at: "2026-12-19T15:21:56Z"
+updated_at: "2026-12-19T15:34:52Z"
 ---
 
 # Stage 8/8: Pull Request (status)
@@ -21,7 +21,7 @@ updated_at: "2026-12-19T15:21:56Z"
 | Artifact status | Approved |
 | Iteration | 1 |
 | Started | 2026-12-19T15:20:15Z |
-| Last updated | 2026-12-19T15:21:56Z |
+| Last updated | 2026-12-19T15:34:52Z |
 | Approved by | Venkatesh S |
 | Approved at | 2026-12-19T15:21:56Z |
 
@@ -32,3 +32,4 @@ updated_at: "2026-12-19T15:21:56Z"
 | 2026-12-19T15:20:15Z | 1 | stage started (iteration 1 draft created) | In Progress | Draft | orchestrator | — |
 | 2026-12-19T15:21:20Z | 1 | submitted for human review (iteration 1) | Awaiting Approval | Draft | release-manager | PR description + CHANGELOG composed; draft PR recommended; known limitations VD-001..VD-007; blocked on no git remote and gh not installed |
 | 2026-12-19T15:21:56Z | 1 | approved (iteration 1) | Approved | Approved | Venkatesh S (human) | — |
+| 2026-12-19T15:34:52Z | 1 | PR merged by human | Approved | Approved | orchestrator | https://github.com/VenkateshSOfficial/application-project-ai/pull/1 (merge 11ea0f4) |

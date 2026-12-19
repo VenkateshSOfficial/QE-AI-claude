@@ -3,7 +3,7 @@
   "title": "Basic E-Commerce Web Application",
   "story": "docs/user-stories/EPMEDUAI-2671.md",
   "createdAt": "2026-12-19T13:52:13Z",
-  "updatedAt": "2026-12-19T15:21:56Z",
+  "updatedAt": "2026-12-19T15:34:52Z",
   "stages": {
     "requirements": {
       "status": "Approved",
@@ -312,7 +312,7 @@
       "artifactStatus": "Approved",
       "iteration": 1,
       "startedAt": "2026-12-19T15:20:15Z",
-      "updatedAt": "2026-12-19T15:21:56Z",
+      "updatedAt": "2026-12-19T15:34:52Z",
       "approvedBy": "Venkatesh S",
       "approvedAt": "2026-12-19T15:21:56Z",
       "timeline": [
@@ -342,6 +342,15 @@
           "artifactStatus": "Approved",
           "actor": "Venkatesh S (human)",
           "notes": ""
+        },
+        {
+          "at": "2026-12-19T15:34:52Z",
+          "iteration": 1,
+          "event": "PR merged by human",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "orchestrator",
+          "notes": "https://github.com/VenkateshSOfficial/application-project-ai/pull/1 (merge 11ea0f4)"
         }
       ]
     }
