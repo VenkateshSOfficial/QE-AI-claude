@@ -2,10 +2,10 @@
 feature_id: "EPMEDUAI-2671"
 stage: 7
 stage_id: "verification"
-stage_status: "Not Started"
-artifact_status: null
+stage_status: "Approved"
+artifact_status: "Approved"
 iteration: 1
-updated_at: null
+updated_at: "2026-12-19T15:20:10Z"
 ---
 
 # Stage 7/8: Verification (status)
@@ -16,16 +16,19 @@ updated_at: null
 |---|---|
 | Feature | EPMEDUAI-2671: Basic E-Commerce Web Application |
 | Agent | `qa-verifier` |
-| Stage status | **Not Started** |
+| Stage status | **Approved** |
 | Artifact | [verification-report.md](./verification-report.md) |
-| Artifact status | — |
+| Artifact status | Approved |
 | Iteration | 1 |
-| Started | — |
-| Last updated | — |
-| Approved by | — |
-| Approved at | — |
+| Started | 2026-12-19T15:15:20Z |
+| Last updated | 2026-12-19T15:20:10Z |
+| Approved by | Venkatesh S |
+| Approved at | 2026-12-19T15:20:10Z |
 
 ## Timeline
 
 | Time (UTC) | Iteration | Event | Stage status | Artifact status | Actor | Notes |
 |---|---|---|---|---|---|---|
+| 2026-12-19T15:15:20Z | 1 | stage started (iteration 1 draft created) | In Progress | Draft | orchestrator | — |
+| 2026-12-19T15:19:20Z | 1 | submitted for human review (iteration 1) | Awaiting Approval | Draft | qa-verifier | Not ready: 201 pass/0 fail/20 DB Not Run/5 expected-fail; AC 32 Pass, 3 Fail (AC-020, AC-026, AC-035), 1 Not Run; VD-001/VD-002 Major; E2E Not Run; lint fails (CR-009) |
+| 2026-12-19T15:20:10Z | 1 | approved (iteration 1) | Approved | Approved | Venkatesh S (human) | — |

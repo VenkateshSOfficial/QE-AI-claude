@@ -3,7 +3,7 @@
   "title": "Basic E-Commerce Web Application",
   "story": "docs/user-stories/EPMEDUAI-2671.md",
   "createdAt": "2026-12-19T13:52:13Z",
-  "updatedAt": "2026-12-19T15:15:20Z",
+  "updatedAt": "2026-12-19T15:20:10Z",
   "stages": {
     "requirements": {
       "status": "Approved",
@@ -270,14 +270,42 @@
       ]
     },
     "verification": {
-      "status": "Not Started",
-      "artifactStatus": null,
+      "status": "Approved",
+      "artifactStatus": "Approved",
       "iteration": 1,
-      "startedAt": null,
-      "updatedAt": null,
-      "approvedBy": null,
-      "approvedAt": null,
-      "timeline": []
+      "startedAt": "2026-12-19T15:15:20Z",
+      "updatedAt": "2026-12-19T15:20:10Z",
+      "approvedBy": "Venkatesh S",
+      "approvedAt": "2026-12-19T15:20:10Z",
+      "timeline": [
+        {
+          "at": "2026-12-19T15:15:20Z",
+          "iteration": 1,
+          "event": "stage started (iteration 1 draft created)",
+          "status": "In Progress",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": ""
+        },
+        {
+          "at": "2026-12-19T15:19:20Z",
+          "iteration": 1,
+          "event": "submitted for human review (iteration 1)",
+          "status": "Awaiting Approval",
+          "artifactStatus": "Draft",
+          "actor": "qa-verifier",
+          "notes": "Not ready: 201 pass/0 fail/20 DB Not Run/5 expected-fail; AC 32 Pass, 3 Fail (AC-020, AC-026, AC-035), 1 Not Run; VD-001/VD-002 Major; E2E Not Run; lint fails (CR-009)"
+        },
+        {
+          "at": "2026-12-19T15:20:10Z",
+          "iteration": 1,
+          "event": "approved (iteration 1)",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "Venkatesh S (human)",
+          "notes": ""
+        }
+      ]
     },
     "pull-request": {
       "status": "Not Started",
