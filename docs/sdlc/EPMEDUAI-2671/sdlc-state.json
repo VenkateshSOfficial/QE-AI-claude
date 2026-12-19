@@ -3,7 +3,7 @@
   "title": "Basic E-Commerce Web Application",
   "story": "docs/user-stories/EPMEDUAI-2671.md",
   "createdAt": "2026-12-19T13:52:13Z",
-  "updatedAt": "2026-12-19T15:01:58Z",
+  "updatedAt": "2026-12-19T15:15:20Z",
   "stages": {
     "requirements": {
       "status": "Approved",
@@ -232,14 +232,42 @@
       ]
     },
     "code-review": {
-      "status": "Not Started",
-      "artifactStatus": null,
+      "status": "Approved",
+      "artifactStatus": "Approved",
       "iteration": 1,
-      "startedAt": null,
-      "updatedAt": null,
-      "approvedBy": null,
-      "approvedAt": null,
-      "timeline": []
+      "startedAt": "2026-12-19T15:02:05Z",
+      "updatedAt": "2026-12-19T15:15:20Z",
+      "approvedBy": "Venkatesh S",
+      "approvedAt": "2026-12-19T15:15:20Z",
+      "timeline": [
+        {
+          "at": "2026-12-19T15:02:05Z",
+          "iteration": 1,
+          "event": "stage started (iteration 1 draft created)",
+          "status": "In Progress",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": ""
+        },
+        {
+          "at": "2026-12-19T15:09:26Z",
+          "iteration": 1,
+          "event": "submitted for human review (iteration 1)",
+          "status": "Awaiting Approval",
+          "artifactStatus": "Draft",
+          "actor": "code-reviewer",
+          "notes": "Request changes: 2 Major (CR-001 stale 'Added to cart' toast masks errors; CR-002 E2E sign-ups exceed 10/h rate limit), 8 Minor, 8 Nit; 0 Blockers; audits clean"
+        },
+        {
+          "at": "2026-12-19T15:15:20Z",
+          "iteration": 1,
+          "event": "approved (iteration 1)",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "Venkatesh S (human)",
+          "notes": ""
+        }
+      ]
     },
     "verification": {
       "status": "Not Started",
