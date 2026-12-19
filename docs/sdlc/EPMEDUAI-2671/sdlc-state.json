@@ -3,7 +3,7 @@
   "title": "Basic E-Commerce Web Application",
   "story": "docs/user-stories/EPMEDUAI-2671.md",
   "createdAt": "2026-12-19T13:52:13Z",
-  "updatedAt": "2026-12-19T14:31:22Z",
+  "updatedAt": "2026-12-19T15:01:58Z",
   "stages": {
     "requirements": {
       "status": "Approved",
@@ -194,14 +194,42 @@
       ]
     },
     "implementation": {
-      "status": "Not Started",
-      "artifactStatus": null,
+      "status": "Approved",
+      "artifactStatus": "Approved",
       "iteration": 1,
-      "startedAt": null,
-      "updatedAt": null,
-      "approvedBy": null,
-      "approvedAt": null,
-      "timeline": []
+      "startedAt": "2026-12-19T14:31:29Z",
+      "updatedAt": "2026-12-19T15:01:58Z",
+      "approvedBy": "Venkatesh S",
+      "approvedAt": "2026-12-19T15:01:58Z",
+      "timeline": [
+        {
+          "at": "2026-12-19T14:31:29Z",
+          "iteration": 1,
+          "event": "stage started (iteration 1 draft created)",
+          "status": "In Progress",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": ""
+        },
+        {
+          "at": "2026-12-19T14:59:00Z",
+          "iteration": 1,
+          "event": "submitted for human review (iteration 1)",
+          "status": "Awaiting Approval",
+          "artifactStatus": "Draft",
+          "actor": "developer",
+          "notes": "T-01..T-44 written; 191 unit tests pass, 20 DB tests + E2E Not Run (no PostgreSQL); build/lint/typecheck clean; npm audit 0 vulns; 8 deviations logged"
+        },
+        {
+          "at": "2026-12-19T15:01:58Z",
+          "iteration": 1,
+          "event": "approved (iteration 1)",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "Venkatesh S (human)",
+          "notes": ""
+        }
+      ]
     },
     "code-review": {
       "status": "Not Started",
