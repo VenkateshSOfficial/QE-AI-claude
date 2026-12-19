@@ -3,7 +3,7 @@
   "title": "Basic E-Commerce Web Application",
   "story": "docs/user-stories/EPMEDUAI-2671.md",
   "createdAt": "2026-12-19T13:52:13Z",
-  "updatedAt": "2026-12-19T14:03:58Z",
+  "updatedAt": "2026-12-19T14:21:57Z",
   "stages": {
     "requirements": {
       "status": "Approved",
@@ -55,11 +55,11 @@
     "architecture": {
       "status": "Approved",
       "artifactStatus": "Approved",
-      "iteration": 1,
+      "iteration": 2,
       "startedAt": "2026-12-19T13:57:54Z",
-      "updatedAt": "2026-12-19T14:03:58Z",
+      "updatedAt": "2026-12-19T14:21:57Z",
       "approvedBy": "Venkatesh S",
-      "approvedAt": "2026-12-19T14:03:58Z",
+      "approvedAt": "2026-12-19T14:21:57Z",
       "timeline": [
         {
           "at": "2026-12-19T13:57:54Z",
@@ -87,18 +87,73 @@
           "artifactStatus": "Approved",
           "actor": "Venkatesh S (human)",
           "notes": ""
+        },
+        {
+          "at": "2026-12-19T14:09:51Z",
+          "iteration": 2,
+          "event": "reopened as iteration 2",
+          "status": "Changes Requested",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": "Design review DR-001..DR-017, DR-021 (High: DR-001 rate limiting, DR-002 pg pool errors/timeouts, DR-003 scrypt maxmem) (previous version saved to docs/sdlc/EPMEDUAI-2671/02-architecture/history/architecture.v1.md)"
+        },
+        {
+          "at": "2026-12-19T14:15:22Z",
+          "iteration": 2,
+          "event": "submitted for human review (iteration 2)",
+          "status": "Awaiting Approval",
+          "artifactStatus": "Draft",
+          "actor": "solution-architect",
+          "notes": "Iteration 2: applied design review DR-001..DR-017, DR-021 (rate limiting, pg pool resilience, scrypt maxmem, client auth/cart fixes, test-DB guard); ADR-008 added"
+        },
+        {
+          "at": "2026-12-19T14:21:57Z",
+          "iteration": 2,
+          "event": "approved (iteration 2)",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "Venkatesh S (human)",
+          "notes": ""
         }
       ]
     },
     "design-review": {
-      "status": "Not Started",
-      "artifactStatus": null,
+      "status": "Approved",
+      "artifactStatus": "Approved",
       "iteration": 1,
-      "startedAt": null,
-      "updatedAt": null,
-      "approvedBy": null,
-      "approvedAt": null,
-      "timeline": []
+      "startedAt": "2026-12-19T14:03:59Z",
+      "updatedAt": "2026-12-19T14:21:57Z",
+      "approvedBy": "Venkatesh S",
+      "approvedAt": "2026-12-19T14:21:57Z",
+      "timeline": [
+        {
+          "at": "2026-12-19T14:03:59Z",
+          "iteration": 1,
+          "event": "stage started (iteration 1 draft created)",
+          "status": "In Progress",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": ""
+        },
+        {
+          "at": "2026-12-19T14:15:22Z",
+          "iteration": 1,
+          "event": "submitted for human review (iteration 1)",
+          "status": "Awaiting Approval",
+          "artifactStatus": "Draft",
+          "actor": "design-reviewer",
+          "notes": "Approve with changes: 21 findings (0C/3H/8M/10L), DD-001..DD-017; architecture changes applied in architecture iteration 2"
+        },
+        {
+          "at": "2026-12-19T14:21:57Z",
+          "iteration": 1,
+          "event": "approved (iteration 1)",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "Venkatesh S (human)",
+          "notes": ""
+        }
+      ]
     },
     "impl-plan": {
       "status": "Not Started",

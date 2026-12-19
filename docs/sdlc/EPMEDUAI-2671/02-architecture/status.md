@@ -4,8 +4,8 @@ stage: 2
 stage_id: "architecture"
 stage_status: "Approved"
 artifact_status: "Approved"
-iteration: 1
-updated_at: "2026-12-19T14:03:58Z"
+iteration: 2
+updated_at: "2026-12-19T14:21:57Z"
 ---
 
 # Stage 2/8: Architecture (status)
@@ -19,11 +19,11 @@ updated_at: "2026-12-19T14:03:58Z"
 | Stage status | **Approved** |
 | Artifact | [architecture.md](./architecture.md) |
 | Artifact status | Approved |
-| Iteration | 1 |
+| Iteration | 2 |
 | Started | 2026-12-19T13:57:54Z |
-| Last updated | 2026-12-19T14:03:58Z |
+| Last updated | 2026-12-19T14:21:57Z |
 | Approved by | Venkatesh S |
-| Approved at | 2026-12-19T14:03:58Z |
+| Approved at | 2026-12-19T14:21:57Z |
 
 ## Timeline
 
@@ -32,3 +32,6 @@ updated_at: "2026-12-19T14:03:58Z"
 | 2026-12-19T13:57:54Z | 1 | stage started (iteration 1 draft created) | In Progress | Draft | orchestrator | — |
 | 2026-12-19T14:03:01Z | 1 | submitted for human review (iteration 1) | Awaiting Approval | Draft | solution-architect | npm-workspaces monorepo (shared/server/client), Express 5 + pg + Vite React; opaque-token httpOnly session in PG, fixed 1h; scrypt; 7 ADRs; full FR/NFR traceability |
 | 2026-12-19T14:03:58Z | 1 | approved (iteration 1) | Approved | Approved | Venkatesh S (human) | — |
+| 2026-12-19T14:09:51Z | 2 | reopened as iteration 2 | Changes Requested | Draft | orchestrator | Design review DR-001..DR-017, DR-021 (High: DR-001 rate limiting, DR-002 pg pool errors/timeouts, DR-003 scrypt maxmem) (previous version saved to docs/sdlc/EPMEDUAI-2671/02-architecture/history/architecture.v1.md) |
+| 2026-12-19T14:15:22Z | 2 | submitted for human review (iteration 2) | Awaiting Approval | Draft | solution-architect | Iteration 2: applied design review DR-001..DR-017, DR-021 (rate limiting, pg pool resilience, scrypt maxmem, client auth/cart fixes, test-DB guard); ADR-008 added |
+| 2026-12-19T14:21:57Z | 2 | approved (iteration 2) | Approved | Approved | Venkatesh S (human) | — |
