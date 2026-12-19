@@ -1,0 +1,126 @@
+{
+  "featureId": "EPMEDUAI-2671",
+  "title": "Basic E-Commerce Web Application",
+  "story": "docs/user-stories/EPMEDUAI-2671.md",
+  "createdAt": "2026-12-19T13:52:13Z",
+  "updatedAt": "2026-12-19T13:57:50Z",
+  "stages": {
+    "requirements": {
+      "status": "Approved",
+      "artifactStatus": "Approved",
+      "iteration": 1,
+      "startedAt": "2026-12-19T13:52:13Z",
+      "updatedAt": "2026-12-19T13:57:50Z",
+      "approvedBy": "Venkatesh S",
+      "approvedAt": "2026-12-19T13:57:50Z",
+      "timeline": [
+        {
+          "at": "2026-12-19T13:52:13Z",
+          "iteration": 1,
+          "event": "stage started (iteration 1 draft created)",
+          "status": "In Progress",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": ""
+        },
+        {
+          "at": "2026-12-19T13:54:10Z",
+          "iteration": 1,
+          "event": "clarification round 1",
+          "status": "In Progress",
+          "artifactStatus": "Draft",
+          "actor": "orchestrator",
+          "notes": "8 questions raised (OQ-1..OQ-8), 2 blocking"
+        },
+        {
+          "at": "2026-12-19T13:56:58Z",
+          "iteration": 1,
+          "event": "submitted for human review (iteration 1)",
+          "status": "Awaiting Approval",
+          "artifactStatus": "Draft",
+          "actor": "requirements-analyst",
+          "notes": "35 FR, 10 NFR, 36 AC; all 8 clarifications resolved (defaults accepted); A-9..A-14 open for review"
+        },
+        {
+          "at": "2026-12-19T13:57:50Z",
+          "iteration": 1,
+          "event": "approved (iteration 1)",
+          "status": "Approved",
+          "artifactStatus": "Approved",
+          "actor": "Venkatesh S (human)",
+          "notes": ""
+        }
+      ]
+    },
+    "architecture": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    },
+    "design-review": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    },
+    "impl-plan": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    },
+    "implementation": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    },
+    "code-review": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    },
+    "verification": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    },
+    "pull-request": {
+      "status": "Not Started",
+      "artifactStatus": null,
+      "iteration": 1,
+      "startedAt": null,
+      "updatedAt": null,
+      "approvedBy": null,
+      "approvedAt": null,
+      "timeline": []
+    }
+  }
+}
